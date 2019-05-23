@@ -1,4 +1,4 @@
-通信するデータの仕様
+## 通信するデータの仕様
 
 ```
 send = [
@@ -18,7 +18,7 @@ send = [
 			    LED3    LED4    LED5
 			    LED6    LED7    LED8
 
-leapmotion側のモードの仕様
+## leapmotion側のモードの仕様
 
 	led_status : LEDのデータ（現在状態）List[ [now] for i in range(9)]
 	
